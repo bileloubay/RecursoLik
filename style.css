@@ -1,0 +1,95 @@
+@import url('CSS/root.css');
+
+@import url('CSS/cards.css');
+@import url('CSS/formule.css');
+@import url('CSS/scrollbar.css');
+@import url('CSS/separateurs.css');
+@import url('CSS/stylo.css');
+@import url('CSS/tables.css');
+@import url('CSS/titres.css');
+
+@import url('Subject.css');
+
+
+*{
+    box-sizing: border-box;
+}
+
+.center-element{
+    margin-inline: auto;
+}
+
+.center-elements{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.center-text{
+    text-align: center;
+}
+
+
+
+body{
+    position: relative;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: consolas;
+    font-size: 16px;
+    color: var(--defaut);
+    background-color: var(--bg);
+
+}
+
+
+
+pad{
+    position: relative;
+    display: block;
+    padding-left: 5px;
+    padding-block: 10px;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: var(--header-bg-color);
+}
+
+header-title{
+    display: block;
+    font-weight: bold;
+    padding-block: 5px;
+    color: var(--titre);
+    text-align: center;
+    font-size: 30px;
+    font-family: cursive;
+}
+
+main{
+    background-color: #020a3b;
+    max-width: 900px;
+    margin-inline: auto;
+    overflow: auto;
+    height: calc(100dvh - 50px);
+}
+
+main-text{
+    display: block;
+    text-align: center;
+    margin-block: 40px;
+
+}
+
+main-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
