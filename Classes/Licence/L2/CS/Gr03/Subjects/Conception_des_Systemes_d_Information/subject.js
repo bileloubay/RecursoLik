@@ -10,24 +10,9 @@ export const courses = {
                 "label" : "Hela Limam<br>hela.limam@isi.utm.tn"
             },
             "Professeure de TD": {
-                // "path": "mailto:faycel.beji@isi.utm.tn", 
-                "label" : "Moez Ben Rkaya<br>-@isi.utm.tn"
+                "path": "mailto:moez.benregaia@isi.utm.tn", 
+                "label" : "Moez Ben Regaia<br>moez.benregaia@isi.utm.tn"
             },
         }
-    },
-    
-    "&Chapitre 01" : {
-        "path": "Cours/Chapitre 01.html",
-        "parts" : {
-            "Section 01": {
-                "path": "", 
-                "label" : "Chapitre 01 - Section 01"
-            }
-        }
-    },
-
-    "Chapitre 02": {
-        "path": "", 
-        "label" : "Chapitre 02"
-    },
+    }
 }

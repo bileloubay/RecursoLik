@@ -10,8 +10,8 @@ export const courses = {
                 "label" : "Mayssa Frikha<br>mayssa.frikha@isi.utm.tn"
             },
             "Professeur de TP": {
-                // "path": "mailto:faycel.beji@isi.utm.tn", 
-                "label" : "Moez Ben Rkaya<br>-@isi.utm.tn"
+                "path": "mailto:moez.benregaia@isi.utm.tn", 
+                "label" : "Moez Ben Regaia<br>moez.benregaia@isi.utm.tn"
             },
         }
     }
