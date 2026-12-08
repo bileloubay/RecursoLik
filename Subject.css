@@ -1,8 +1,9 @@
 main-subject-container{
     display: flex;
-    flex-direction: column;
-    width: 200px;
-    height: 200px;
+    flex-direction: row;
+    width: 400px;
+    height: 100px;
+    gap: 20px;
     padding: 10px;
     background-color: rgba(0, 112, 250, 0.156);
     border-radius: 12px;
@@ -10,10 +11,17 @@ main-subject-container{
 }
 
 main-subject-title{
-    display: block;
+    display: flex;
+    flex: 1;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+
+
     padding-top: 5px;
     font-weight: bold;
     text-align: center;
+    
 }
 
 main-subject-image{
@@ -21,13 +29,13 @@ main-subject-image{
     justify-content: center;
     align-items: center;
 
-    flex: 1;
-    min-height: 0;
-    padding: 10px;
+    /* flex: 1;
+    min-height: 0; */
+    /* padding: 10px; */
     border-radius: 12px;
     
-    width: 100%;
-    background-color: rgba(0, 187, 255, 0.059);
+    width: 25%;
+    /* background-color: rgba(0, 187, 255, 0.059); */
 
     &>img{
         max-width: 100%;
@@ -36,7 +44,7 @@ main-subject-image{
     }
 }
 
-
+/* 
 
 subject-body{
     display: block;
@@ -73,8 +81,8 @@ subject-logo{
 subject-section{
     display: block;
     cursor: pointer;
-    /* background-color: #fff; */
-    /* padding-inline: 5px; */
+    background-color: #fff;
+    padding-inline: 5px;
     margin-block: 20px;
     background-color: rgba(1, 99, 112, 0.09);
     border-radius: 12px;
@@ -84,16 +92,26 @@ subject-section{
 subject-expander{
     display: block;
     position: absolute;
-    /* bottom: 0; */
+    bottom: 0;
     right: 10px;
-    /* background-color: red; */
+    background-color: red;
     text-align: center;
     font-size: 18px;
     
 }
 
+
+
+
+
+
+
+
+
+
+
 subject-section{
-    /* background-color: #fff; */
+    background-color: #fff;
     display: block;
 }
 
@@ -103,8 +121,8 @@ subject-section-title{
     display: block;
     cursor: pointer;
     border-bottom: 2px solid;
-    /* background-color: #fff; */
-    /* margin-block: 10px; */
+    background-color: #fff;
+    margin-block: 10px;
     padding: 10px;
 }
 
@@ -116,4 +134,4 @@ subject-section-body{
     margin-block: 10px;
     padding: 10px;
     padding-bottom: 20px;
-}
+} */

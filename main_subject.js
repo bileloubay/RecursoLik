@@ -54,7 +54,9 @@ document.querySelectorAll("access-link").forEach(link => {
 
 
 document.addEventListener("subjectDataReady", () =>{
-    const subjects = window.subjectData;
+    const courses = window.subjectData;
+    console.log(courses);
+    
     let content = "";
 
     const card_generator = (cours, add=["", "", ""]) => {

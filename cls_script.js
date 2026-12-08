@@ -32,7 +32,7 @@ document.addEventListener("classSubjectsReady", () =>{
                 <main-subject-image>
                     <img src="${logo_path}">
                 </main-subject-image>
-                <main-subject-title>${key}</main-subject-title>
+                <main-subject-title>${subjects[key].label}</main-subject-title>
                 
             </main-subject-container>`;
                 console.log(subject);

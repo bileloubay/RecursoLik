@@ -131,9 +131,10 @@ header-ham{
 }
 
 main{
-    background-color: var(--logo-color);
+    /* background-color: var(--logo-color); */
     max-width: 900px;
     margin-inline: auto;
+    padding-top: 20px;
     overflow: auto;
     height: calc(100dvh - 50px);
 }

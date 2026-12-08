@@ -1,10 +1,7 @@
 :root {
     --header-bg-color: teal;
-    --bg: rgb(0, 0, 0);
+    --bg: rgb(0, 0, 17);
     --logo-color: #001414;
-
-    --scrollbar-thumb: var(--header-bg-color);
-    --scrollbar-thumb-hover: white;
 
     --titre: #fa0f42;
     --titre-bg: #a92441;
@@ -26,6 +23,7 @@
 
     --card: var(--rose);
     --card-bg: var(--lrose);
+    --card-bg-soft: var(--lrose-soft);
     --card-sep: var(--srose);
 
 
@@ -35,11 +33,12 @@
 
 
     /* Couleurs */
-    --defaut: var(--bleu);
+    --defaut: var(--lbleu);
 
         /* Bleu et Light Bleu */
-    --bleu: rgb(40, 86, 191);
-    --lbleu: rgb(4, 4, 131);
+    --bleu: rgb(4, 4, 131);
+    --lbleu: rgb(98, 134, 216);
+    /* --lbleu: rgb(38, 74, 157); */
 
         /* Noir, Light Noir */
     --noir: black;
@@ -61,9 +60,10 @@
     --steal: #32aea8;
 
         /* Rose, Light Rose, Soft Rose */
-    --rose: rgb(189, 7, 76);
-    --lrose: rgb(254, 107, 163);
-    --srose: var(--rose);
+    --rose: rgb(171, 6, 69);
+    --lrose: rgb(225, 109, 154);
+    --lrose-soft: rgba(254, 107, 163, 0.05);
+    --srose: rgb(235, 22, 103);
 
         /* Orange, Light Orange, Soft Orange */
     --orange: rgb(209, 67, 15);

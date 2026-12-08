@@ -98,8 +98,10 @@
     <titre></titre>
     <card-container></card-container>
 
-    <script>
+    <script type="module">
         const params = new URLSearchParams(window.location.search);
+        console.log(params);
+        
         const subject = params.get('subject_name');
         const subject_folder = params.get('subject_folder');
         const subject_js = `./Subjects/${subject_folder}/subject.js`
@@ -109,9 +111,9 @@
         script.type = "module"
         document.body.appendChild(script);
 
-        import {courses} from subject_js;
-        Window.subjectData = courses;
-
+        const {courses} = await import(subject_js);
+        window.subjectData = courses;
+        console.log(courses);
         document.dispatchEvent(new Event("subjectDataReady"));
 
         document.querySelector("titre").textContent = subject
