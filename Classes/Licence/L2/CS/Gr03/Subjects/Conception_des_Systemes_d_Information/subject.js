@@ -9,10 +9,10 @@ export const courses = {
                 "path": "mailto:hela.limam@isi.utm.tn", 
                 "label" : "Hela Limam<br>hela.limam@isi.utm.tn"
             },
-            // "Professeure de TD": {
-            //     "path": "mailto:faycel.beji@isi.utm.tn", 
-            //     "label" : "Faycel Beji<br>faycel.beji@isi.utm.tn"
-            // },
+            "Professeure de TD": {
+                // "path": "mailto:faycel.beji@isi.utm.tn", 
+                "label" : "Moez Ben Rkaya<br>-@isi.utm.tn"
+            },
         }
     },
     
