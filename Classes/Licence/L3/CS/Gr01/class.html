@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L3CS01</title>
+    <link rel="stylesheet" href="/RecursoLik/style.css">
+</head>
+<body>
+    <header>
+        <header-logo><img src="/RecursoLik/Assets/RecursoLik Symbol.png" alt="RecursoLik Logo"></header-logo>
+        <header-title>RecursoLik <cls-name>L3CS01</cls-name></header-title>
+        <header-ham>=</header-ham>
+    </header>
+    <main-content>
+        
+    </main-content>
+    <script type="module">
+        import {subjects} from "./data.js";
+        window.classSubjects = subjects;
+
+        document.dispatchEvent(new Event("classSubjectsReady"));
+        
+    </script>
+    <script src="/RecursoLik/cls_script.js"></script>
+</body>
+</html>

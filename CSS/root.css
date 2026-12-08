@@ -1,11 +1,12 @@
 :root {
-    --header-bg-color: #a92441;
+    --header-bg-color: teal;
     --bg: rgb(0, 0, 0);
+    --logo-color: #001414;
 
     --scrollbar-thumb: var(--header-bg-color);
     --scrollbar-thumb-hover: white;
 
-    --titre: #0062ff;
+    --titre: #fa0f42;
     --titre-bg: #a92441;
 
     --stitre1: var(--rouge);

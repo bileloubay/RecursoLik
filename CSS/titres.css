@@ -1,3 +1,14 @@
+titre{
+    display: block;
+    font-weight: bold;
+    margin-top: 0;
+    padding-block: 5px;
+    color: var(--titre);
+    text-align: center;
+    font-size: 24px;
+    font-family: serif;
+
+}
 st1, st2, st3, st-or, st-rs{
     display: block;
     font-weight: bold;
