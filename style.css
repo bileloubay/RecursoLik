@@ -92,6 +92,7 @@ header-logo{
     padding: 3px;
     margin-right: 10px;
     text-align: center;
+    cursor: pointer;
     &>img{
         max-width: 100%;
         max-height: 100%;
