@@ -2,24 +2,13 @@ export const courses = {
     "&Important": {
         "parts" : {
             "Dossier Drive": {
-                "path": "", 
-                "label" : "Cours"
-            }
+                "path": "https://drive.google.com/drive/folders/1OPUd_YvAgf7YvnlPpgEsH81vW8XSSrM-?usp=drive_link", 
+                "label" : "Cours<br>Travaux Dirigés"
+            },
+            // "Professeur": {
+            //     "path": "mailto:faycel.beji@isi.utm.tn", 
+            //     "label" : "Faycel Beji<br>faycel.beji@isi.utm.tn"
+            // },
         }
-    },
-    
-    "&Chapitre 01" : {
-        "path": "Cours/Chapitre 01.html",
-        "parts" : {
-            "Section 01": {
-                "path": "", 
-                "label" : "Chapitre 01 - Section 01"
-            }
-        }
-    },
-
-    "Chapitre 02": {
-        "path": "", 
-        "label" : "Chapitre 02"
-    },
+    }
 }

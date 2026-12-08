@@ -2,24 +2,13 @@ export const courses = {
     "&Important": {
         "parts" : {
             "Dossier Drive": {
-                "path": "", 
-                "label" : "Cours"
-            }
+                "path": "https://drive.google.com/drive/folders/1CiSbPp2IFg0dZNPNqIUYmbH8wpUweMqM?usp=drive_link", 
+                "label" : "Cours<br>Révision DS<br>Travaux Dirigés"
+            },
+            "Professeur": {
+                "path": "mailto:mariem.nenni@isi.utm.tn", 
+                "label" : "Mariem Nenni<br>mariem.nenni@isi.utm.tn"
+            },
         }
-    },
-    
-    "&Chapitre 01" : {
-        "path": "Cours/Chapitre 01.html",
-        "parts" : {
-            "Section 01": {
-                "path": "", 
-                "label" : "Chapitre 01 - Section 01"
-            }
-        }
-    },
-
-    "Chapitre 02": {
-        "path": "", 
-        "label" : "Chapitre 02"
-    },
+    }
 }

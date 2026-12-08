@@ -2,24 +2,13 @@ export const courses = {
     "&Important": {
         "parts" : {
             "Dossier Drive": {
-                "path": "", 
-                "label" : "Cours"
-            }
+                "path": "https://drive.google.com/drive/folders/1j34QIGtNpjbRe8j2MDJyxVxFGIh6ehyn?usp=drive_link", 
+                "label" : "Cours<br>Révision DS UML<br>Travaux Pratiques"
+            },
+            "Professeur": {
+                "path": "mailto:faycel.beji@isi.utm.tn", 
+                "label" : "Faycel Beji<br>faycel.beji@isi.utm.tn"
+            },
         }
-    },
-    
-    "&Chapitre 01" : {
-        "path": "Cours/Chapitre 01.html",
-        "parts" : {
-            "Section 01": {
-                "path": "", 
-                "label" : "Chapitre 01 - Section 01"
-            }
-        }
-    },
-
-    "Chapitre 02": {
-        "path": "", 
-        "label" : "Chapitre 02"
-    },
+    }
 }

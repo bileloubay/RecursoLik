@@ -2,24 +2,17 @@ export const courses = {
     "&Important": {
         "parts" : {
             "Dossier Drive": {
-                "path": "", 
-                "label" : "Cours"
-            }
+                "path": "https://drive.google.com/drive/folders/1CW1PFHSe-rxxmq3m1ebrgoyfP_3GCx7Y?usp=drive_link", 
+                "label" : "Cours<br>Révision DS JAVA<br>Travaux Pratiques<br>Vidéos de Monsieur Moez"
+            },
+            "Professeur de cours": {
+                "path": "mailto:mayssa.frikha@isi.utm.tn", 
+                "label" : "Mayssa Frikha<br>mayssa.frikha@isi.utm.tn"
+            },
+            "Professeur de TP": {
+                "path": "mailto:faycel.beji@isi.utm.tn", 
+                "label" : "Faycel Beji<br>faycel.beji@isi.utm.tn"
+            },
         }
-    },
-    
-    "&Chapitre 01" : {
-        "path": "Cours/Chapitre 01.html",
-        "parts" : {
-            "Section 01": {
-                "path": "", 
-                "label" : "Chapitre 01 - Section 01"
-            }
-        }
-    },
-
-    "Chapitre 02": {
-        "path": "", 
-        "label" : "Chapitre 02"
-    },
+    }
 }

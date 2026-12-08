@@ -2,9 +2,17 @@ export const courses = {
     "&Important": {
         "parts" : {
             "Dossier Drive": {
-                "path": "", 
-                "label" : "Cours"
-            }
+                "path": "https://drive.google.com/drive/folders/1di7k3EARU0pRSBBRyiLeU8Cy4bnCpRJt?usp=drive_link", 
+                "label" : "Cours<Travaux Dirigés<br>Travaux Pratiques"
+            },
+            // "Professeur de Cours et TD": {
+            //     "path": "mailto:faycel.beji@isi.utm.tn", 
+            //     "label" : "Faycel Beji<br>faycel.beji@isi.utm.tn"
+            // },
+            // "Professeur de TP": {
+            //     "path": "mailto:faycel.beji@isi.utm.tn", 
+            //     "label" : "Faycel Beji<br>faycel.beji@isi.utm.tn"
+            // },
         }
     },
     

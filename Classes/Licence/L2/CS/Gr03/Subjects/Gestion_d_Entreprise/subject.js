@@ -2,6 +2,14 @@ const rel_path = "Subjects/Gestion_d_Entreprise/Cours/"
 export const courses = {
     "&Important": {
         "parts" : {
+            "Dossier Drive": {
+                "path": "https://drive.google.com/drive/folders/1Vf7ZKitpl9AVCsWnsSwv_q8zcTv-RWqj", 
+                "label" : "Anciens DS<br>Cours<br>Examen<br>Présentation"
+            },
+            "Professeur": {
+                "path": "mailto:anissa.cherni@isi.utm.tn", 
+                "label" : "Anissa Cherni<br>anissa.cherni@isi.utm.tn"
+            },
             "Devoir Surveillé": {
                 "path": rel_path+"Examen.html", 
                 "label" : "Examen Écrit", 
@@ -19,10 +27,6 @@ export const courses = {
                 "label" : "L'environnement de l'entreprise"
             },
 
-            "Dossier Drive": {
-                "path": "https://drive.google.com/drive/folders/1Vf7ZKitpl9AVCsWnsSwv_q8zcTv-RWqj", 
-                "label" : "Anciens DS<br>Cours<br>Examen<br>Présentation"
-            }
         }
     },
     
