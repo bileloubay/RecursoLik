@@ -18,21 +18,21 @@ export const courses = {
     "&Vidéos" : {
         "path": "",
         "parts" : {
-            "Playlist : Révision DS Java": {
+            "Playlist : Correction DS 2025": {
                 "path": "https://www.youtube.com/playlist?list=PLTyWxe8FryOs", 
-                "label" : "Correction DS 2025"
+                "label" : "Révision DS Java"
             },
-            "Vidéo : Révision TP Java": {
+            "Vidéo : Abstraction, Polymorphisme et Interfaces": {
                 "path": "https://youtu.be/MhVZQmTX1Dc", 
-                "label" : "Abstraction, Polymorphisme et Interfaces"
+                "label" : "Révision TP Java"
             },
-            "Playlist : Révision Examen Java": {
+            "Playlist : Correction Examen 2026": {
                 "path": "https://www.youtube.com/playlist?list=PLRlw4rD1efg8", 
-                "label" : "Correction Examen 2026"
+                "label" : "Révision Examen Java"
             },
-            "Playlist : Révision Examen Java": {
+            "Playlist : QCM par Gemini": {
                 "path": "https://www.youtube.com/playlist?list=PLXEyh4duquhI", 
-                "label" : "QCM par Gemini"
+                "label" : "Révision Examen Java"
             },
         }
     },

@@ -18,13 +18,13 @@ export const courses = {
     "&Vidéos" : {
         "path": "",
         "parts" : {
-            "Playlist : Révision Examen Conception": {
+            "Playlist : Correction Examen 2025": {
                 "path": "https://www.youtube.com/playlist?list=PLV5vJom16INU", 
-                "label" : "Correction Examen 2026"
+                "label" : "Révision Examen Conception"
             },
-            "Playlist : Révision Examen Conception": {
+            "Playlist : Correction Examen 2025": {
                 "path": "https://www.youtube.com/playlist?list=PLaBCU8je3mFI", 
-                "label" : "Correction Examen 2025"
+                "label" : "Révision Examen Conception"
             },
         }
     },
