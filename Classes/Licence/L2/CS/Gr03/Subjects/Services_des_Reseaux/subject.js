@@ -14,5 +14,14 @@ export const courses = {
                 "label" : "Sahar Ben Yaala<br>sahar.banyaala@isi.utm.tn"
             },
         }
-    }
+    },
+    "&Vidéos" : {
+        "path": "",
+        "parts" : {
+            "Vidéo : Révision DS": {
+                "path": "https://youtu.be/-UpLBBgd6Yc?si=MvF-2NvPQfvc8A6w", 
+                "label" : "DS Services des Réseaux"
+            }
+        }
+    },
 }

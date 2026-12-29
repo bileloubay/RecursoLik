@@ -14,5 +14,18 @@ export const courses = {
                 "label" : "Moez Ben Regaia<br>moez.benregaia@isi.utm.tn"
             },
         }
-    }
+    },
+    "&Vidéos" : {
+        "path": "",
+        "parts" : {
+            "Playlist : Révision Examen Conception": {
+                "path": "https://www.youtube.com/playlist?list=PLV5vJom16INU", 
+                "label" : "Correction Examen 2026"
+            },
+            "Playlist : Révision Examen Conception": {
+                "path": "https://www.youtube.com/playlist?list=PLaBCU8je3mFI", 
+                "label" : "Correction Examen 2025"
+            },
+        }
+    },
 }

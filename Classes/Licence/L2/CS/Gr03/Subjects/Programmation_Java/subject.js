@@ -14,5 +14,26 @@ export const courses = {
                 "label" : "Moez Ben Regaia<br>moez.benregaia@isi.utm.tn"
             },
         }
-    }
+    },
+    "&Vidéos" : {
+        "path": "",
+        "parts" : {
+            "Playlist : Révision DS Java": {
+                "path": "https://www.youtube.com/playlist?list=PLTyWxe8FryOs", 
+                "label" : "Correction DS 2025"
+            },
+            "Vidéo : Révision TP Java": {
+                "path": "https://youtu.be/MhVZQmTX1Dc", 
+                "label" : "Abstraction, Polymorphisme et Interfaces"
+            },
+            "Playlist : Révision Examen Java": {
+                "path": "https://www.youtube.com/playlist?list=PLRlw4rD1efg8", 
+                "label" : "Correction Examen 2026"
+            },
+            "Playlist : Révision Examen Java": {
+                "path": "https://www.youtube.com/playlist?list=PLXEyh4duquhI", 
+                "label" : "QCM par Gemini"
+            },
+        }
+    },
 }

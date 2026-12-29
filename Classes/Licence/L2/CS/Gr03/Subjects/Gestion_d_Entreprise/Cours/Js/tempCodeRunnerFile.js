@@ -1,4 +1,0 @@
-flowchart ${fcdir}
-${nodes}
-
-${links}

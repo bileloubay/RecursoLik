@@ -22,14 +22,18 @@ export const courses = {
                 "desc" : "Le 10 Décembre" 
             },
 
-            "Séance 01 en ligne - Chapitre 02": {
-                "path": "https://drive.google.com/file/d/1k8ay2K9bXlTICVIEt8E_cYZtesYqwtN4/view", 
-                "label" : "L'environnement de l'entreprise"
-            },
-
         }
     },
     
+    "&Vidéos" : {
+        "path": "",
+        "parts" : {
+            "Séance en ligne - Chapitre 02": {
+                "path": "https://drive.google.com/file/d/1k8ay2K9bXlTICVIEt8E_cYZtesYqwtN4/view", 
+                "label" : "L'environnement de l'entreprise"
+            },
+        }
+    },
     "&Chapitre 01 : L'Entreprise" : {
         "path": rel_path+"Chapitre 01.html",
         "parts" : {
