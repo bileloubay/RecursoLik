@@ -3,7 +3,7 @@ export const courses = {
         "parts" : {
             "Dossier Drive": {
                 "path": "https://drive.google.com/drive/folders/1di7k3EARU0pRSBBRyiLeU8Cy4bnCpRJt?usp=drive_link", 
-                "label" : "Cours<Travaux Dirigés<br>Travaux Pratiques"
+                "label" : "Cours<br>Travaux Dirigés<br>Travaux Pratiques"
             },
             "Professeur de Cours et TD": {
                 "path": "mailto:essaied.garoui@isi.utm.tn", 
