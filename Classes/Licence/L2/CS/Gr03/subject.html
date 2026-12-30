@@ -16,7 +16,6 @@
         
             font-family: consolas;
             font-size: 16px;
-            color: var(--defaut);
             background-color: var(--bg);
 
         }
@@ -30,15 +29,14 @@
             display: block;
             cursor: pointer;
             position: relative;
-            border: 3px solid var(--card);
+            border: 3px solid var(--subj-titre);
             padding: 10px 10px 20px;
             min-width: 300px;
             width: 100%;
             margin-block: 10px;
 
-            background-color: var(--card-bg-soft);
+            background-color: var(--subj-main-bg);
             border-radius: 11px;
-            /* border-top-left-radius: 0; */
             text-align: center;
         }
 
@@ -48,59 +46,64 @@
             top: 0;
             left: 11px;
             transform: translateY(calc(-50% - 1px));
-            color: var(--card);
+            color: var(--subj-titre);
 
             background-color: black;
             font-size: 16px;
             font-weight: bold;
 
-            border: 3px solid var(--card);
+            border: 3px solid var(--subj-titre);
 
             border-radius: 11px;
             padding: 2px 10px;
 
         }
+        card-title{
+            
+            color: cadetblue;
+            border-color: cadetblue;
+
+        }
         
         card-content{
-            color: var(--card-bg);
+            color: rgb(199, 253, 255);
         }
 
         fieldset{
             display: block;
             width: 100%;
             display: flex;
-            gap: 20px;
+            gap: 10px;
             flex-wrap: wrap;
             justify-content:space-evenly;
             align-items: stretch;
-            border-color: var(--card);
+            border-color: var(--subj-titre);
             border-width: 3px;
             border-style: solid;
             border-radius: 11px;
-            background-color: var(--card-bg-soft);
+            background-color: var(--subj-main-bg);
             padding-block: 20px;
             margin-bottom: 10px;
             margin-inline: 0;
         }
         legend{
-            color: var(--card);
+            color: var(--subj-titre);
             font-weight: bold;
             padding-inline: 10px;
             background-color: black;
             border-radius: 11px;
-            border: 3px solid var(--card);
+            border: 3px solid var(--subj-titre);
         }
 
         
     </style>
 </head>
 <body>
-    <titre></titre>
+    <subject-title></subject-title>
     <card-container></card-container>
 
     <script type="module">
         const params = new URLSearchParams(window.location.search);
-        console.log(params);
         
         const subject = params.get('subject_name');
         const subject_folder = params.get('subject_folder');
@@ -113,10 +116,9 @@
 
         const {courses} = await import(subject_js);
         window.subjectData = courses;
-        console.log(courses);
         document.dispatchEvent(new Event("subjectDataReady"));
 
-        document.querySelector("titre").textContent = subject
+        document.querySelector("subject-title").textContent = subject
         document.title = subject;
     </script>
     <script src="/RecursoLik/main_subject.js"></script>

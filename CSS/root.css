@@ -1,7 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Ojuju:wght@200..800&display=swap');
+
 :root {
     --header-bg-color: teal;
     --bg: rgb(0, 0, 17);
     --logo-color: #001414;
+
+    --subj-titre: #0487ce;
+    --subj-main-bg: color-mix(
+        in srgb,
+        var(--subj-titre) 10%,
+        transparent
+    );
+    --subj-header: #3c535f;
+
 
     --titre: #fa0f42;
     --titre-bg: #a92441;

@@ -60,7 +60,9 @@ document.addEventListener("subjectDataReady", () =>{
     let content = "";
 
     const card_generator = (cours, add=["", "", ""]) => {
-        this_card_content = `<card-content lrose>${cours[1].desc}</card-content>`
+        console.log(cours);
+        
+        this_card_content = `<card-content>${cours[1].desc}</card-content>`
         return `
             <a class="card" target="_self" href="${cours[1].path}" ${add[0]}>
                 <card-label ${add[1]}${add[2]}>
@@ -81,7 +83,7 @@ document.addEventListener("subjectDataReady", () =>{
                 </legend>`
 
             for (const scours of Object.entries(cours[1].parts)) {
-                content += card_generator(scours, ['style="width: fit-content; border-width: 2px;border-color: var(--srose)"', 'style="border-width: 2px;font-size: 12px;right: 11px;"', " brd-c-srose srose"])
+                content += card_generator(scours, ['style="width: fit-content; border-width: 2px;"border-color: var(--subj-header)""', 'style="border-width: 2px;font-size: 12px;right: 11px;"', " "])
             }
             content += "</fieldset>"
             
