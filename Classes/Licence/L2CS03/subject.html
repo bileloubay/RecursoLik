@@ -18,7 +18,7 @@
             cursor: pointer;
             position: relative;
             border: 3px solid var(--subj-titre);
-            padding: 10px 10px 20px;
+            padding: 10px;
             min-width: 300px;
             width: 100%;
             margin-block: 10px;
@@ -32,12 +32,13 @@
             display: block;
             position: absolute;
             top: 0;
-            left: 11px;
+            left: 5px;
+            /* width: calc(100% - 10px); */
             transform: translateY(calc(-50% - 1px));
             color: var(--subj-titre);
 
             background-color: black;
-            font-size: 16px;
+            font-size: 12px;
             font-weight: bold;
 
             border: 3px solid var(--subj-titre);
@@ -47,9 +48,9 @@
 
         }
         card-title{
-            
+            margin-bottom: 7px;
             color: var(--defaut);
-            border-color: cadetblue;
+            border-color: var(--defaut);
 
         }
         
@@ -102,13 +103,9 @@
             </sep-dot>
             <subject-title></subject-title>
         </header-title>
-        <subject-title></subject-title>
     </header>
-    <main>
-        <div>
-            <card-container></card-container>
-        </div>
-    </main>
+    <nav></nav>
+    <main></main>
 
     <script type="module">
         const params = new URLSearchParams(window.location.search);

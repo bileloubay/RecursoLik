@@ -1,5 +1,6 @@
 export const courses = {
-    "&Important": {
+    "Détails" : {
+        "target" : "Details",
         "parts" : {
             "Dossier Drive": {
                 "path": "https://drive.google.com/drive/folders/1WjjHQCvGJ7A-kt1Qwp2usKIFvCk36DNt?usp=drive_link", 
@@ -15,7 +16,7 @@ export const courses = {
             },
         }
     },
-    "&Vidéos" : {
+    "Vidéos" : {
         "path": "",
         "parts" : {
             "Playlist : Correction Examen 2026": {

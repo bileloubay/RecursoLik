@@ -1,5 +1,6 @@
 export const courses = {
-    "&Important": {
+    "Détails" : {
+        "target" : "Details",
         "parts" : {
             "Dossier Drive": {
                 "path": "https://drive.google.com/drive/folders/1CW1PFHSe-rxxmq3m1ebrgoyfP_3GCx7Y?usp=drive_link", 
@@ -15,7 +16,7 @@ export const courses = {
             },
         }
     },
-    "&Vidéos" : {
+    "Vidéos" : {
         "path": "",
         "parts" : {
             "Playlist : Correction DS 2025": {

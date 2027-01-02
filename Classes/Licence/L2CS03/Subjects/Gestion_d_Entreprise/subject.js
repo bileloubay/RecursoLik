@@ -1,6 +1,7 @@
 const rel_path = "Subjects/Gestion_d_Entreprise/Cours/"
 export const courses = {
-    "&Important": {
+    "Détails" : {
+        "target" : "Details",
         "parts" : {
             "Dossier Drive": {
                 "path": "https://drive.google.com/drive/folders/1Vf7ZKitpl9AVCsWnsSwv_q8zcTv-RWqj", 
@@ -25,8 +26,8 @@ export const courses = {
         }
     },
     
-    "&Vidéos" : {
-        "path": "",
+    "Vidéos" : {
+        "target" : "Videos",
         "parts" : {
             "Séance en ligne - Chapitre 02": {
                 "path": "https://drive.google.com/file/d/1k8ay2K9bXlTICVIEt8E_cYZtesYqwtN4/view", 
@@ -34,38 +35,43 @@ export const courses = {
             },
         }
     },
-    "&Chapitre 01 : L'Entreprise" : {
-        "path": rel_path+"Chapitre 01.html",
+    "Cours" : {
+        "target" : "Courses",
         "parts" : {
-            "Initiation": {
-                "path": rel_path+"Chapitre1.0.html", 
-                "label" : "Introduction à la gestion"
+            "&Chapitre 01 : L'Entreprise" : {
+                "path": rel_path+"Chapitre 01.html",
+                "parts" : {
+                    "Initiation": {
+                        "path": rel_path+"Chapitre1.0.html", 
+                        "label" : "Introduction à la gestion"
+                    },
+        
+                    "Section 01-02": {
+                        "path": rel_path+"Chapitre1.1-2.html", 
+                        "label" : "Définition et rôles de l'entreprise"
+                    },
+        
+                    "Section 03": {
+                        "path": rel_path+"Chapitre1.3.html", 
+                        "label" : "Typologie des entreprises"
+                    }
+                }
             },
-
-            "Section 01-02": {
-                "path": rel_path+"Chapitre1.1-2.html", 
-                "label" : "Définition et rôles de l'entreprise"
+        
+            "Chapitre 02": {
+                "path": rel_path+"Chapitre 02.html", 
+                "label" : "L'environnement de l'entreprise"
             },
-
-            "Section 03": {
-                "path": rel_path+"Chapitre1.3.html", 
-                "label" : "Typologie des entreprises"
-            }
+        
+            "Chapitre 03": {
+                "path": rel_path+"Chapitre 03.html", 
+                "label" : "Le processus de gestion"
+            },
+        
+            "Chapitre 04": {
+                "path": rel_path+"Chapitre 04.html", 
+                "label" : "Le manager"
+            },
         }
-    },
-
-    "Chapitre 02": {
-        "path": rel_path+"Chapitre 02.html", 
-        "label" : "L'environnement de l'entreprise"
-    },
-
-    "Chapitre 03": {
-        "path": rel_path+"Chapitre 03.html", 
-        "label" : "Le processus de gestion"
-    },
-
-    "Chapitre 04": {
-        "path": rel_path+"Chapitre 04.html", 
-        "label" : "Le manager"
-    },
+    }
 }

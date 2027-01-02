@@ -1,9 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Ojuju:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ojuju:wght@200..800&family=Lekton:ital,wght@0,400;0,700;1,400&family=Madimi+One&display=swap');
 
 :root {
-    --header-bg-color: #0487ce;
     --bg: rgb(0, 0, 17);
-    --logo-color: #001414;
+    --main-bg: #0487ce;
+    --second-bg: #02689f;
+    --main-color: #001414;
 
     --subj-titre: #0487ce;
     --subj-main-bg: color-mix(
@@ -49,7 +50,6 @@
         /* Bleu et Light Bleu */
     --bleu: rgb(4, 4, 131);
     --lbleu: rgb(98, 134, 216);
-    /* --lbleu: rgb(38, 74, 157); */
 
         /* Noir, Light Noir */
     --noir: black;

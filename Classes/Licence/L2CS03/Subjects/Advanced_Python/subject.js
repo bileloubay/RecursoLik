@@ -1,5 +1,6 @@
 export const courses = {
-    "&Important": {
+    "Détails" : {
+        "target" : "Details",
         "parts" : {
             "Dossier Drive": {
                 "path": "https://drive.google.com/drive/folders/1j34QIGtNpjbRe8j2MDJyxVxFGIh6ehyn?usp=drive_link", 

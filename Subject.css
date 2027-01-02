@@ -72,7 +72,7 @@ subject-title{
     /* color: var(--subj-titre); */
 
     text-align: center;
-    font-size: clamp(14px, 2%, 24px);
+    font-size: clamp(11px, 3vw, 25px);
 }
 
 /* 
@@ -106,11 +106,13 @@ subject-expander{
     position: absolute;
     bottom: 0;
     right: 10px;
-    background-color: red;
     text-align: center;
     font-size: 18px;
     
 }
+
+
+
 
 
 
