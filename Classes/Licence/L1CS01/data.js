@@ -1,11 +1,8 @@
+export const manager_name = null;
+export const manager_email = null;
+
 export const subjects = {
-    "[subject_folder_name]" : {
-        "label" : "[subject_label]", 
-        "cats" : [
-            "C",
-            "TD",
-            "TP",
-            "CI"
-        ]
+    "Matiere" : {
+        "label" : "Matiere",
     }
 }

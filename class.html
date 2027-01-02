@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="/RecursoLik/style.css">
+</head>
+<body>
+    <header>
+        <header-logo onclick="window.location.href = '/RecursoLik'">
+            <img src="/RecursoLik/Assets/RecursoLik Symbol.png" alt="RecursoLik Logo">
+        </header-logo>
+
+        <header-title>
+            <logo-name style="cursor: auto;">
+                <cls-name></cls-name>
+                <b>R</b>ecurso<b>L</b>ik
+            </logo-name>
+        </header-title>
+    </header>
+    <nav>
+        <a href="#Subjects">Matières</a>
+        <a href="#Details">Détails</a>
+    </nav>
+    <main pb="20">
+        <div id="Details">
+            <p t-centre>
+                Class Manager : <span id="manager_name"></span>
+                <br>
+                E-mail : <span id="manager_email"></span>
+            </p>
+        </div>
+        <div id="Subjects" class="selected">
+            <main-content>
+                
+            </main-content>
+        </div>
+    </main>
+    <script type="module">
+        const params = new URLSearchParams(window.location.search);
+        
+        window.major = params.get('major');
+        window.class_name = params.get('class');
+        window.main_path = `/RecursoLik/Classes/${major}/${class_name}/`
+        
+        console.log(class_name);
+        
+
+        document.title = class_name;
+        document.querySelector("cls-name").textContent = class_name;
+
+        const data = await import(main_path+"data.js");
+
+        document.getElementById("manager_name").textContent = (data.manager_name == null ? "none" : data.manager_name);
+
+        document.getElementById("manager_email").textContent = (data.manager_email == null ? "none" : data.manager_email);
+
+        window.class_subjects = data.subjects;
+
+
+        document.dispatchEvent(new Event("classSubjectsReady"));
+        
+    </script>
+    <script src="/RecursoLik/cls_script.js"></script>
+</body>
+</html>
