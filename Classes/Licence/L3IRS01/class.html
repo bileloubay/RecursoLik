@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L3IRS01</title>
+    <link rel="stylesheet" href="/RecursoLik/style.css">
+</head>
+<body>
+    <header>
+        <header-logo onclick="window.location.href = '/RecursoLik'">
+            <img src="/RecursoLik/Assets/RecursoLik Symbol.png" alt="RecursoLik Logo">
+        </header-logo>
+
+        <header-title>
+            <logo-name onclick="window.location.href = '/RecursoLik/Classes/Licence/L3IRS01/class.html'">
+                <cls-name>L3IRS01</cls-name>
+                <b>R</b>ecurso<b>L</b>ik
+            </logo-name>
+        </header-title>
+    </header>
+    
+    <main pb="20">
+        <div>
+            <p t-centre>
+                Class Manager : - 
+                <br>
+                E-mail : -
+            </p>
+
+            <main-content>
+                
+            </main-content>
+        </div>
+    </main>
+    <script type="module">
+        import {subjects} from "./data.js";
+        window.classSubjects = subjects;
+
+        document.dispatchEvent(new Event("classSubjectsReady"));
+        
+    </script>
+    <script src="/RecursoLik/cls_script.js"></script>
+</body>
+</html>
